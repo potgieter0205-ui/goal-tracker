@@ -1,0 +1,6 @@
+{
+  "name": "goal-band",
+  "version": "0.1.0",
+  "description": "Shows the chat's goal, its tasks and percentage complete in a band above the prompt.",
+  "types": "./types/index.d.ts"
+}

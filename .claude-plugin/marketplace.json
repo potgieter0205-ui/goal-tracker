@@ -1,0 +1,5 @@
+{
+  "name": "goal-band",
+  "owner": { "name": "potgieter0205-ui" },
+  "plugins": [{ "name": "goal-band", "source": "./", "description": "Goal, tasks and % complete in a band above the prompt." }]
+}
